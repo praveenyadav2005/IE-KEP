@@ -1,0 +1,22 @@
+/* TODO: Add your CSS styles here */
+/* Hint: Start with basic reset, then add styling for each section */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* TODO: Style the header and navigation */
+
+/* TODO: Style the hero section */
+
+/* TODO: Style other sections */
+
+/* TODO: Add responsive design */
